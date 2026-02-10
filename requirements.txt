@@ -1,0 +1,12 @@
+langchain
+langchain_openai
+python_dotenv
+grandalf
+langchain_community
+pypdf
+jq   
+unstructured[pdf, csv, txt, json]
+langchain_google_genai
+chromadb
+faiss-cpus
+rank_bm25

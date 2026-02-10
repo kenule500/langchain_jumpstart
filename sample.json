@@ -1,0 +1,62 @@
+{
+  "page": "webinar_landing",
+  "sections": [
+    {
+      "id": "header",
+      "type": "navigation",
+      "logo": true,
+      "socials": ["instagram", "facebook"]
+    },
+    {
+      "id": "hero",
+      "type": "hero",
+      "headline": "Speak English Confidently",
+      "subtext": "Join our free live webinar",
+      "cta": "Register Now"
+    },
+    {
+      "id": "gallery",
+      "type": "image_grid",
+      "images": 3
+    },
+    {
+      "id": "value",
+      "type": "text_cta",
+      "headline": "Why This Webinar?",
+      "description": "Learn simple techniques to speak English naturally without fear.",
+      "cta": "Join the Webinar"
+    },
+    {
+      "id": "feature",
+      "type": "split_section",
+      "headline": "Practical & Beginner Friendly",
+      "description": "Real-life speaking tips you can use immediately",
+      "image": true
+    },
+    {
+      "id": "community",
+      "type": "image_grid",
+      "headline": "Meet Other Learners",
+      "images": 3
+    },
+    {
+      "id": "subscribe",
+      "type": "form",
+      "headline": "Stay Updated",
+      "fields": ["name", "email"],
+      "cta": "Subscribe"
+    },
+    {
+      "id": "final_cta",
+      "type": "banner",
+      "headline": "Ready to Start Speaking?",
+      "cta": "Get Started"
+    },
+    {
+      "id": "footer",
+      "type": "footer",
+      "logo": true,
+      "socials": ["instagram", "facebook"]
+    }
+  ]
+}
